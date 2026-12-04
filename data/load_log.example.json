@@ -1,0 +1,10 @@
+{
+  "device": {"name": "Example Cube", "serial": "000000", "model_code": "EXAMPLE", "software": "0.0.0"},
+  "entries": [
+    {"verified_name": "ExampleMed 10 mg tablet", "cube_name": "ExampleMed", "aliases": [], "bin": "1A", "schedule": "08:00", "pills_per_dose": 1, "photo_verified": false},
+    {"verified_name": "Vitamin D3", "cube_name": "d-3", "aliases": ["d-3", "d3"], "bin": "1B", "schedule": "08:00", "pills_per_dose": 1, "photo_verified": false}
+  ],
+  "medications_total": 2,
+  "medications_loaded": 2,
+  "quantities_entered": false
+}
